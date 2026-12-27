@@ -1,0 +1,16 @@
+name: build-over-workers-recommended
+display-name: Build Over Workers Recommended
+author: Monsterfish
+version: 1.0.2
+type: plugin
+game:
+- SHC==1.41
+- SHCE==1.41
+family:
+- name: build-over-workers
+meta:
+  version: 1.0.0
+dependencies:
+  framework: '>=3.0.7'
+  frontend: '>=1.0.17'
+  build-over-workers: ^1.0.2

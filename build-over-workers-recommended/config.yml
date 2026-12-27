@@ -1,0 +1,19 @@
+meta:
+  version: 1.0.0
+config-sparse:
+  modules:
+    build-over-workers:
+      config:
+        buildings:
+          contents:
+            suggested-value: true
+        walls:
+          contents:
+            suggested-value: true
+        keepOnWalls:
+          contents:
+            suggested-value: true
+        allies:
+          contents:
+            suggested-value: true
+  plugins: {}
